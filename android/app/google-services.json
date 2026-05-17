@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "825584356284",
+    "firebase_url": "https://fir-auth-1132-410cd-default-rtdb.firebaseio.com",
+    "project_id": "fir-auth-1132-410cd",
+    "storage_bucket": "fir-auth-1132-410cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825584356284:android:b404ce4d38be3193bcb9b9",
+        "android_client_info": {
+          "package_name": "com.example.testdrov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGv4Lm9aELVQ4bYhkqdWIsxmbvdo8ZH78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

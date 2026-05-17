@@ -1,0 +1,31 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - aether_linter.dart
+    - setup.dart
+    - raid_concurrency_test.dart
+  errors:
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+    unawaited_futures: error
+    avoid_empty_else: error
+    empty_catches: error
+
+linter:
+  rules:
+    - avoid_dynamic_calls
+    - avoid_empty_else
+    - avoid_print
+    - cancel_subscriptions
+    - close_sinks
+    - empty_catches
+    - empty_constructor_bodies
+    - empty_statements
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+    - unawaited_futures
+    - use_key_in_widget_constructors
